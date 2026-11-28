@@ -1,4 +1,4 @@
-const CACHE_NAME = "nextup-clock-v12";
+const CACHE_NAME = "nextup-clock-v13";
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
